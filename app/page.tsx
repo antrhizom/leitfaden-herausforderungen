@@ -7,7 +7,7 @@ export default function Home() {
           Leitfaden: Herausforderungen gestalten
         </h1>
         <p className="text-lg text-gray-600">
-          Am Beispiel <strong>Krankenversicherung</strong> &ndash; Die eigene
+          Am Beispiel <strong>Krankenversicherung</strong> – Die eigene
           Police verstehen und optimieren
         </p>
       </header>
@@ -24,18 +24,18 @@ export default function Home() {
             ]}
           />
           <Card
-            title="Lernaktivit&auml;t"
+            title="Lernaktivität"
             color="bg-green-50 border-green-200"
             items={[
-              "Vollst&auml;ndige Handlung: Informieren, Planen, Entscheiden, Ausf&uuml;hren, Kontrollieren, Reflektieren",
+              "Vollständige Handlung: Informieren, Planen, Entscheiden, Ausführen, Kontrollieren, Reflektieren",
             ]}
           />
           <Card
-            title="Leistungs&uuml;berpr&uuml;fung"
+            title="Leistungsüberprüfung"
             color="bg-amber-50 border-amber-200"
             items={[
               "Formativ: Peer-Feedback auf Optimierungsvorschlag",
-              "Summativ: Begr&uuml;ndeter Massnahmenplan (offenes Produkt)",
+              "Summativ: Begründeter Massnahmenplan (offenes Produkt)",
             ]}
           />
         </div>
@@ -49,9 +49,9 @@ export default function Home() {
         <h2 className="text-2xl font-semibold mb-3">Die Herausforderung</h2>
         <blockquote className="border-l-4 border-blue-500 pl-4 italic text-lg">
           Du hast soeben deine erste eigene Krankenversicherungspolice
-          erhalten. Die Pr&auml;mie scheint hoch &ndash; aber stimmt dein Modell
-          &uuml;berhaupt? Welche Franchise passt zu deiner Lebenssituation?
-          Welche Zusatzversicherungen brauchst du wirklich &ndash; und
+          erhalten. Die Prämie scheint hoch – aber stimmt dein Modell
+          überhaupt? Welche Franchise passt zu deiner Lebenssituation?
+          Welche Zusatzversicherungen brauchst du wirklich – und
           welche kosten dich nur Geld?
         </blockquote>
       </section>
@@ -64,68 +64,68 @@ export default function Home() {
         <div className="bg-white border rounded-lg p-6 space-y-2">
           <p>
             <strong>Situation:</strong> Lara wird 19 und muss ihre
-            Krankenversicherung selbst w&auml;hlen. Ihre Eltern hatten sie bei
+            Krankenversicherung selbst wählen. Ihre Eltern hatten sie bei
             der CSS mit Franchise 300 und Telemedizin-Modell versichert.
           </p>
           <p>
-            <strong>Eckdaten:</strong> Monatspraemie CHF 380.&ndash; |
+            <strong>Eckdaten:</strong> Monatsprämie CHF 380.– |
             Franchise CHF 300 | Modell: Telemedizin | Zusatz: Spital
             halbprivat, Zahnversicherung
           </p>
           <p>
             <strong>Frage:</strong> Lara geht selten zum Arzt, verdient als
-            Lernende CHF 1&apos;200/Monat. Wie kann sie ihre Police rechtlich
+            Lernende CHF 1{"'"}200/Monat. Wie kann sie ihre Police rechtlich
             korrekt und finanziell sinnvoll optimieren?
           </p>
         </div>
       </section>
 
-      {/* Vollstaendige Handlung */}
+      {/* Vollständige Handlung */}
       <section className="mb-10">
         <h2 className="text-2xl font-semibold mb-4">
-          Vollst&auml;ndige Handlung &ndash; 6 Phasen
+          Vollständige Handlung – 6 Phasen
         </h2>
         <div className="space-y-4">
           <Phase
             nr={1}
             title="Informieren"
             dauer="20 Min."
-            lernende="Eigene Police lesen und Begriffe kl&auml;ren (Franchise, Selbstbehalt, OKP vs. VVG). Digitale Hilfsmittel: Priminfo.admin.ch, KVG-Glossar."
+            lernende="Eigene Police lesen und Begriffe klären (Franchise, Selbstbehalt, OKP vs. VVG). Digitale Hilfsmittel: Priminfo.admin.ch, KVG-Glossar."
             lehrperson="Stellt Leitfragen bereit. Zeigt Struktur einer Police an einem Beispiel."
           />
           <Phase
             nr={2}
             title="Planen"
             dauer="10 Min."
-            lernende="Definieren: Was will ich pr&uuml;fen? (Franchise? Modell? Zusatzversicherungen?) Erstellen einer kurzen Checkliste."
+            lernende="Definieren: Was will ich prüfen? (Franchise? Modell? Zusatzversicherungen?) Erstellen einer kurzen Checkliste."
             lehrperson="Erinnert an Planungsschritt. Stellt Vorlage/Scaffold bereit."
           />
           <Phase
             nr={3}
             title="Entscheiden"
             dauer="5 Min."
-            lernende="W&auml;hlen den Fokus: z.B. Franchise-Wechsel + K&uuml;ndigung Zahnversicherung."
-            lehrperson="Kurze R&uuml;ckfrage: Ist die Entscheidung begr&uuml;ndet?"
+            lernende="Wählen den Fokus: z.B. Franchise-Wechsel + Kündigung Zahnversicherung."
+            lehrperson="Kurze Rückfrage: Ist die Entscheidung begründet?"
           />
           <Phase
             nr={4}
-            title="Ausf&uuml;hren"
+            title="Ausführen"
             dauer="25 Min."
-            lernende="Pr&auml;mienvergleich durchf&uuml;hren (Priminfo). K&uuml;ndigungsfristen pr&uuml;fen (KVG Art. 7). Konkreten Massnahmenplan schreiben."
+            lernende="Prämienvergleich durchführen (Priminfo). Kündigungsfristen prüfen (KVG Art. 7). Konkreten Massnahmenplan schreiben."
             lehrperson="Begleitet individuell. Gibt Joker/Scaffolds bei Bedarf."
           />
           <Phase
             nr={5}
             title="Kontrollieren"
             dauer="10 Min."
-            lernende="Peer-Review: Tauscht Massnahmenplan mit Partner/in. Pr&uuml;ft auf Vollst&auml;ndigkeit und rechtliche Korrektheit."
+            lernende="Peer-Review: Tauscht Massnahmenplan mit Partner/in. Prüft auf Vollständigkeit und rechtliche Korrektheit."
             lehrperson="Gibt formatives Feedback. Macht Lernstand sichtbar."
           />
           <Phase
             nr={6}
             title="Reflektieren"
             dauer="10 Min."
-            lernende="Was habe ich &uuml;ber meine eigene Versicherung gelernt? Was w&uuml;rde ich im echten Leben tats&auml;chlich &auml;ndern?"
+            lernende="Was habe ich über meine eigene Versicherung gelernt? Was würde ich im echten Leben tatsächlich ändern?"
             lehrperson="Moderiert kurze Plenumsdiskussion. Sichert Erkenntnisse."
           />
         </div>
@@ -136,9 +136,9 @@ export default function Home() {
         <h2 className="text-2xl font-semibold mb-3">Rolle der Lehrperson</h2>
         <ul className="list-disc pl-6 space-y-1">
           <li>Gibt Struktur durch die 6 Phasen</li>
-          <li>Setzt digitale Hilfsmittel gezielt ein (Priminfo, KI als Erkl&auml;rhilfe)</li>
-          <li>Bietet Scaffolds/Joker f&uuml;r schw&auml;chere Lernende</li>
-          <li>Begleitet formativ &ndash; keine klassische Wissenspr&uuml;fung</li>
+          <li>Setzt digitale Hilfsmittel gezielt ein (Priminfo, KI als Erklärhilfe)</li>
+          <li>Bietet Scaffolds/Joker für schwächere Lernende</li>
+          <li>Begleitet formativ – keine klassische Wissensprüfung</li>
           <li>Sichert am Ende die Erkenntnisse im Plenum</li>
         </ul>
       </section>
@@ -150,25 +150,25 @@ export default function Home() {
           <div className="border rounded-lg p-4">
             <h3 className="font-semibold">Priminfo.admin.ch</h3>
             <p className="text-sm text-gray-600">
-              Offizieller Pr&auml;mienrechner des BAG zum Vergleichen
+              Offizieller Prämienrechner des BAG zum Vergleichen
             </p>
           </div>
           <div className="border rounded-lg p-4">
-            <h3 className="font-semibold">KI-Erkl&auml;rhilfe</h3>
+            <h3 className="font-semibold">KI-Erklärhilfe</h3>
             <p className="text-sm text-gray-600">
-              ChatGPT / Claude zum Kl&auml;ren von Fachbegriffen (KVG, VVG)
+              ChatGPT / Claude zum Klären von Fachbegriffen (KVG, VVG)
             </p>
           </div>
           <div className="border rounded-lg p-4">
             <h3 className="font-semibold">Checklisten-Vorlage</h3>
             <p className="text-sm text-gray-600">
-              Digitale Vorlage f&uuml;r den Planungsschritt (z.B. Notion, Word)
+              Digitale Vorlage für den Planungsschritt (z.B. Notion, Word)
             </p>
           </div>
           <div className="border rounded-lg p-4">
             <h3 className="font-semibold">Peer-Feedback-Raster</h3>
             <p className="text-sm text-gray-600">
-              Kriterienbasiertes Raster f&uuml;r die Kontrollphase
+              Kriterienbasiertes Raster für die Kontrollphase
             </p>
           </div>
         </div>
@@ -176,8 +176,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="text-center text-sm text-gray-400 border-t pt-6">
-        Leitfaden Herausforderungen &ndash; bbw &ndash; Grundlage zur
-        Weiterarbeit
+        Leitfaden Herausforderungen – bbw – Grundlage zur Weiterarbeit
       </footer>
     </main>
   );
